@@ -2,8 +2,10 @@
 num1 = float(input("Enter the first number: "))
 num2 = float(input("Enter the second number: "))
 
-# Calculate the sum
-result = num1 + num2
+# Calculate results
+addition = num1 + num2
+multiplication = num1 * num2
 
 # Display the addition
 print(f"The sum of {num1} and {num2} is: {result}")
+print(f"The product of {num1} and {num2} is: {multiplication}")
